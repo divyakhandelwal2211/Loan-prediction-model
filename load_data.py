@@ -2,7 +2,7 @@ import pandas as pd
 from db.database import get_connection
 
 # Load CSV
-df = pd.read_csv("/Users/vinaysharma/loan_ml_system/db/loan_data.csv")
+df = pd.read_csv(r"C:\Users\HP\Desktop\Loan_Prediction_model\db\loan_data.csv")
 
 # Rename columns to match DB schema
 df = df.rename(columns={
